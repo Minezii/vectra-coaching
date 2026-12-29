@@ -3,6 +3,7 @@
   "installCommand": "",
   "outputDirectory": "showcase",
   "rewrites": [
+    { "source": "/app", "destination": "/index.html" },
     {
       "source": "/directions",
       "destination": "/index.html"
@@ -58,7 +59,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+          "value": "default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; frame-ancestors https://web.telegram.org https://*.web.telegram.org"
         }
       ]
     }
